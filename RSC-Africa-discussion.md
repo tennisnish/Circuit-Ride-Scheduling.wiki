@@ -1,0 +1,1 @@
+Discuss here rather than on email - global view and can mention people with "@". Won't get lost in inbox.
